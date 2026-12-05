@@ -1,11 +1,15 @@
 package org.example;
 
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
 
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
 
+        LocalTime hora = LocalTime.now();
+        DateTimeFormatter formato = DateTimeFormatter.ofPattern("HH:mm:ss");
 
 
             Scanner sc= new Scanner(System.in);
@@ -95,6 +99,7 @@ public class Main {
                         System.out.println("Monedas de 0,01€: " + monedas1c);
 
                         System.out.println( "¡¡Gracias por su Visita!!");
+                        System.out.println("Operacion realizada a las " + hora.format(formato));
 
 
 
@@ -168,6 +173,8 @@ public class Main {
 
                         if (suma % 10 == 0 && suma <= 150) {
                             System.out.println("Número de tarjeta válido");
+                            System.out.println("Operacion realizada a las " + hora.format(formato));
+
                         } else {
                             System.out.println("Número de tarjeta no válido");
                         }
@@ -298,7 +305,9 @@ public class Main {
                         if (restaDigitoControl == restaDigito2Control){
                             System.out.println("Dígito de Control es válido");
                             System.out.println("La transferencia de "+ cantidad + "€ " + " se ha realizado con éxito");
-                            System.out.println("Sele ha cobrado: " + cantidad);
+                            System.out.println("Se le ha cobrado: " + cantidad);
+                            System.out.println("Operacion realizada a las " + hora.format(formato));
+
                         }else {
                             System.out.println("==============================");
                             System.out.println("Dígito de control no es válido");
