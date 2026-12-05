@@ -1,5 +1,3 @@
-
-
 # 💳 Pasarela de Pago – Java
 
 Aplicación de consola desarrollada en Java que simula un sistema de gestión de pagos mediante diferentes métodos de cobro: efectivo, tarjeta bancaria y transferencia bancaria.
@@ -96,11 +94,15 @@ java -cp out org.example.Main
 
 Al iniciar la aplicación se muestra un menú principal con las tres modalidades de pago disponibles:
 
-```
-____________________Bienvenido App Pagos--------------------1-Pagar con Efectivo2-Pagar con Tarjeta3-Pagar con Transferencia BancariaElija una opción:
-```
+Bienvenido App Pagos
+--------------------
 
-El usuario selecciona el método de pago y sigue las instrucciones mostradas por consola.
+1-Pagar con Efectivo
+2-Pagar con Tarjeta
+3-Pagar con Transferencia Bancaria>
+Elija una opción: 
+
+
 
 ## 🎯 Objetivos de aprendizaje
 
