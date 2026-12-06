@@ -1,0 +1,27 @@
+
+name: Java CI
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    name: Compilar aplicación Java
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Compilar aplicación
+        run: |
+          mkdir -p out
+          javac -d out $(find src -name "*.java")
