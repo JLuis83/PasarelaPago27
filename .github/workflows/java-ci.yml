@@ -1,0 +1,38 @@
+
+name: Java CI
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    name: Compilar aplicación Java
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Compilar aplicación
+        run: |
+          mkdir -p out
+
+          mapfile -t SOURCES < <(find . -type f -name "*.java" -not -path "./.git/*")
+
+          if [ ${#SOURCES[@]} -eq 0 ]; then
+            echo "No se han encontrado archivos Java"
+            exit 1
+          fi
+
+          javac -d out "${SOURCES[@]}"
+
+          echo "Compilación completada correctamente"
+
