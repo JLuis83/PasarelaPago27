@@ -1,4 +1,4 @@
-#Pasarela de Pago – Java
+## Pasarela de Pago – Java
 
 Aplicación de consola desarrollada en Java que simula un sistema de gestión de pagos mediante diferentes métodos de cobro: efectivo, tarjeta bancaria y transferencia bancaria.
 
