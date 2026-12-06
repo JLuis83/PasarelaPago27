@@ -24,4 +24,15 @@ jobs:
       - name: Compilar aplicación
         run: |
           mkdir -p out
-          javac -d out $(find src -name "*.java")
+
+          mapfile -t SOURCES < <(find . -type f -name "*.java" -not -path "./.git/*")
+
+          if [ ${#SOURCES[@]} -eq 0 ]; then
+            echo "No se han encontrado archivos Java"
+            exit 1
+          fi
+
+          javac -d out "${SOURCES[@]}"
+
+          echo "Compilación completada correctamente"
+
