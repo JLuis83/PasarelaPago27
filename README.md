@@ -1,10 +1,10 @@
-# 💳 Pasarela de Pago – Java
+#Pasarela de Pago – Java
 
 Aplicación de consola desarrollada en Java que simula un sistema de gestión de pagos mediante diferentes métodos de cobro: efectivo, tarjeta bancaria y transferencia bancaria.
 
 El proyecto permite practicar conceptos fundamentales de programación, estructuras de control, manipulación de cadenas, operaciones matemáticas y validación de datos.
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
 La aplicación dispone de tres modalidades de pago:
 
@@ -42,7 +42,7 @@ La aplicación dispone de tres modalidades de pago:
 
 - Verificación de los dígitos de control antes de mostrar la confirmación de la operación.
 
-## 🛠️ Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 - **Lenguaje:** Java
 
@@ -58,13 +58,13 @@ La aplicación dispone de tres modalidades de pago:
 
 - **Validación:** comprobaciones de longitud y algoritmos de dígitos de control.
 
-## 📋 Requisitos
+## Requisitos
 
 - Java JDK 14 o superior.
 
 - Terminal o entorno de desarrollo compatible con Java.
 
-## ⚙️ Instalación y ejecución
+## Instalación y ejecución
 
 Clona el repositorio:
 
@@ -90,7 +90,7 @@ Ejecuta la aplicación:
 java -cp out org.example.Main
 ```
 
-## 📸 Funcionamiento
+## Funcionamiento
 
 Al iniciar la aplicación se muestra un menú principal con las tres modalidades de pago disponibles:
 
@@ -104,7 +104,7 @@ Elija una opción:
 
 
 
-## 🎯 Objetivos de aprendizaje
+## Objetivos de aprendizaje
 
 Este proyecto tiene como objetivo poner en práctica los siguientes conocimientos:
 
@@ -121,11 +121,3 @@ Este proyecto tiene como objetivo poner en práctica los siguientes conocimiento
 - Gestión de operaciones monetarias.
 
 - Implementación de validaciones de datos bancarios.
-
-## ⚠️ Limitaciones
-
-Este proyecto es una práctica educativa de programación.
-
-No realiza transacciones bancarias reales, no se conecta con entidades financieras y no procesa pagos mediante proveedores externos.
-
-Las validaciones implementadas son ejercicios de programación y no deben utilizarse para verificar tarjetas o cuentas bancarias en entornos
